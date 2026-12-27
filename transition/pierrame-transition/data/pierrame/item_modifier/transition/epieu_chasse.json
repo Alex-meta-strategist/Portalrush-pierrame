@@ -1,0 +1,33 @@
+{
+  "type": "minecraft:set_components",
+  "components": {
+    "minecraft:item_model": "pierrame:armes/epieu_chasse",
+    "minecraft:custom_data": {
+      "arme": "pierrame:epieu_chasse"
+    },
+    "minecraft:attribute_modifiers": [
+      {
+        "type": "minecraft:attack_damage",
+        "amount": 6,
+        "operation": "add_value",
+        "id": "minecraft:base_attack_damage",
+        "slot": "mainhand"
+      },
+      {
+        "type": "minecraft:attack_speed",
+        "amount": -2.8,
+        "operation": "add_value",
+        "id": "minecraft:base_attack_speed",
+        "slot": "mainhand"
+      },
+      {
+        "type": "minecraft:entity_interaction_range",
+        "amount": 1.5,
+        "operation": "add_value",
+        "id": "pierrame:armes/portee",
+        "slot": "mainhand"
+      }
+    ],
+    "minecraft:max_damage": 450
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:set_components",
+  "components": {
+    "minecraft:item_model": "pierrame:armes/hache_tonnebraise",
+    "minecraft:custom_data": {
+      "arme": "pierrame:hache_tonnebraise"
+    },
+    "minecraft:attribute_modifiers": [
+      {
+        "type": "minecraft:attack_damage",
+        "amount": 12,
+        "operation": "add_value",
+        "id": "minecraft:base_attack_damage",
+        "slot": "mainhand"
+      },
+      {
+        "type": "minecraft:attack_speed",
+        "amount": -3.0,
+        "operation": "add_value",
+        "id": "minecraft:base_attack_speed",
+        "slot": "mainhand"
+      }
+    ],
+    "minecraft:max_damage": 2031
+  }
+}

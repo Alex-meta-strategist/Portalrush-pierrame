@@ -1,0 +1,48 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:written_book",
+          "modifier": {
+            "type": "minecraft:set_components",
+            "components": {
+              "minecraft:written_book_content": {
+                "title": {
+                  "raw": "Les Dormeuses"
+                },
+                "author": "Ouma",
+                "pages": [
+                  {
+                    "raw": {
+                      "text": "Chez nous, on ne meurt pas. On s'assoit.\n\nLe souffle cherche une pierre, y entre et s'endort."
+                    }
+                  },
+                  {
+                    "raw": {
+                      "text": "Les gros rochers de la plaine sont nos Dormeuses.\n\nLes petites veines de gravier sont les chemins usés par ceux qui vont les voir."
+                    }
+                  },
+                  {
+                    "raw": {
+                      "text": "Ma grand-mère est au nord, face au vent. Elle aimait râler.\n\nSi tu casses une pierre pour bâtir ton mur, souviens-toi qu'elle dormait."
+                    }
+                  },
+                  {
+                    "raw": {
+                      "text": "Les Grisepeaux ne t'attaquent pas.\n\nIls gardent leurs morts.\n\nTu ferais pareil."
+                    }
+                  }
+                ],
+                "resolved": true
+              }
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

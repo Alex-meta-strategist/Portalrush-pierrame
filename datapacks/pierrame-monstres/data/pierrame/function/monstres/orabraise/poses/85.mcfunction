@@ -1,0 +1,10 @@
+# Orabraise, animation « pounce_land », pose 7
+scoreboard players set @s moteur.pose 86
+scoreboard players add @s moteur.suite 2
+execute on passengers if entity @s[tag=moteur.os3] run data merge entity @s {start_interpolation:0,interpolation_duration:9,transformation:{translation:[0f,-0.43751f,1.3381f],left_rotation:[0.0184f,0f,0f,0.9998f],scale:[1f,1f,1f],right_rotation:[0f,0f,0f,1f]}}
+execute on passengers if entity @s[tag=moteur.os5] run data merge entity @s {start_interpolation:0,interpolation_duration:9,transformation:{translation:[0.2008f,-0.08191f,1.0795f],left_rotation:[-0.0582f,0.0119f,-0.1225f,0.9907f],scale:[1f,1f,1f],right_rotation:[0f,0f,0f,1f]}}
+execute on passengers if entity @s[tag=moteur.os6] run data merge entity @s {start_interpolation:0,interpolation_duration:9,transformation:{translation:[0f,-0.63711f,1.4872f],left_rotation:[0.0234f,0f,0f,0.9997f],scale:[1f,1f,1f],right_rotation:[0f,0f,0f,1f]}}
+execute on passengers if entity @s[tag=moteur.os10] run data merge entity @s {start_interpolation:0,interpolation_duration:5,transformation:{translation:[0.2494f,-1.08691f,0.4116f],left_rotation:[0.4913f,0.0121f,0.0034f,0.8709f],scale:[1f,1f,1f],right_rotation:[0f,0f,0f,1f]}}
+execute on passengers if entity @s[tag=moteur.os11] run data merge entity @s {start_interpolation:0,interpolation_duration:5,transformation:{translation:[0.2535f,-1.36811f,0.3192f],left_rotation:[-0.3804f,0.0031f,0.009f,0.9248f],scale:[1f,1f,1f],right_rotation:[0f,0f,0f,1f]}}
+execute on passengers if entity @s[tag=moteur.os12] run data merge entity @s {start_interpolation:0,interpolation_duration:3,transformation:{translation:[0.2902f,-1.50501f,0.7015f],left_rotation:[0.098f,-0.0565f,0.0457f,0.9925f],scale:[1f,1f,1f],right_rotation:[0f,0f,0f,1f]}}
+execute on passengers if entity @s[tag=moteur.os14] run data merge entity @s {start_interpolation:0,interpolation_duration:2,transformation:{translation:[0.3125f,-0.83821f,0.5925f],left_rotation:[0.0722f,0f,0f,0.9974f],scale:[0f,0f,0f],right_rotation:[0f,0f,0f,1f]}}

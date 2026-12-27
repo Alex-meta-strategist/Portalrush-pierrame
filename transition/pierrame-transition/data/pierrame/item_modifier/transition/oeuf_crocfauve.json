@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:set_components",
+  "components": {
+    "minecraft:item_model": "pierrame:monstres/oeuf/crocfauve",
+    "minecraft:entity_data": {
+      "id": "minecraft:wolf",
+      "Tags": [
+        "pierrame.monstres.oeuf",
+        "pierrame.monstres.oeuf.crocfauve"
+      ],
+      "Silent": true,
+      "NoAI": true,
+      "DeathLootTable": "moteur:vide"
+    }
+  }
+}

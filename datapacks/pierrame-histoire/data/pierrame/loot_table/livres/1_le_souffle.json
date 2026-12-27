@@ -1,0 +1,48 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:written_book",
+          "modifier": {
+            "type": "minecraft:set_components",
+            "components": {
+              "minecraft:written_book_content": {
+                "title": {
+                  "raw": "Le Souffle"
+                },
+                "author": "Ouma",
+                "pages": [
+                  {
+                    "raw": {
+                      "text": "Étranger,\n\nje m'appelle Ouma. J'écris pour toi parce que tu n'as pas demandé avant d'entrer, et que tu ne sais sans doute pas qu'il fallait."
+                    }
+                  },
+                  {
+                    "raw": {
+                      "text": "Ici, rien n'est une chose. L'herbe est quelqu'un. Ta chaussure est quelqu'un.\n\nTout a un souffle : la bête, le vent, le caillou."
+                    }
+                  },
+                  {
+                    "raw": {
+                      "text": "Avant de prendre, pose la main et attends.\n\nSi le vent tombe, c'est oui.\n\nS'il se lève, va voir ailleurs."
+                    }
+                  },
+                  {
+                    "raw": {
+                      "text": "Les loups qui grondent ne te chassent pas. Ils sont nos cousins.\n\nIls nous préviennent quand quelqu'un marche ici sans avoir demandé.\n\nC'est toi."
+                    }
+                  }
+                ],
+                "resolved": true
+              }
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

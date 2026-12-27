@@ -1,0 +1,48 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:written_book",
+          "modifier": {
+            "type": "minecraft:set_components",
+            "components": {
+              "minecraft:written_book_content": {
+                "title": {
+                  "raw": "Cendre et Orage"
+                },
+                "author": "Ouma",
+                "pages": [
+                  {
+                    "raw": {
+                      "text": "Certains enfants répondent à des questions que personne n'a posées.\n\nNous les appelons Cendrorages. J'en suis une."
+                    }
+                  },
+                  {
+                    "raw": {
+                      "text": "Dans une main, la cendre du feu. Dans l'autre, la colère de l'orage.\n\nLe feu veut monter. La foudre veut descendre."
+                    }
+                  },
+                  {
+                    "raw": {
+                      "text": "Entre les deux, il faut quelqu'un. Alors on se met au milieu et on tient, toute une vie.\n\nC'est fatigant."
+                    }
+                  },
+                  {
+                    "raw": {
+                      "text": "Le feu n'est pas méchant. Il a faim.\n\nL'orage n'est pas méchant. Il a peur.\n\nUn malheur, c'est toujours un souffle qui n'est pas chez lui."
+                    }
+                  }
+                ],
+                "resolved": true
+              }
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

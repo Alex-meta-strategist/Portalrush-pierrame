@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:set_components",
+  "components": {
+    "minecraft:item_model": "pierrame:monstres/oeuf/grisepeau",
+    "minecraft:entity_data": {
+      "id": "minecraft:wolf",
+      "Tags": [
+        "pierrame.monstres.oeuf",
+        "pierrame.monstres.oeuf.grisepeau"
+      ],
+      "Silent": true,
+      "NoAI": true,
+      "DeathLootTable": "moteur:vide"
+    }
+  }
+}

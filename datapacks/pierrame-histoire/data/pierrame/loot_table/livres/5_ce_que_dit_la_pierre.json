@@ -1,0 +1,48 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:written_book",
+          "modifier": {
+            "type": "minecraft:set_components",
+            "components": {
+              "minecraft:written_book_content": {
+                "title": {
+                  "raw": "Ce que dit la pierre"
+                },
+                "author": "Ouma",
+                "pages": [
+                  {
+                    "raw": {
+                      "text": "Si tu lis ceci, il est tombé.\n\nJe ne t'en veux pas. Aucun de nous n'en avait la force, ni le cœur."
+                    }
+                  },
+                  {
+                    "raw": {
+                      "text": "Le feu et l'orage sont redescendus dans la pierre.\n\nTonn s'est enfin assis."
+                    }
+                  },
+                  {
+                    "raw": {
+                      "text": "Prends sa hache. Il taillait les perches des tentes avec.\n\nMais d'abord, pose la main dessus."
+                    }
+                  },
+                  {
+                    "raw": {
+                      "text": "Attends.\n\n...\n\nTu as senti ?\n\nLe vent vient de tomber."
+                    }
+                  }
+                ],
+                "resolved": true
+              }
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

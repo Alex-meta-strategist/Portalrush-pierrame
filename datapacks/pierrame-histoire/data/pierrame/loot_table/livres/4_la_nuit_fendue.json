@@ -1,0 +1,53 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:written_book",
+          "modifier": {
+            "type": "minecraft:set_components",
+            "components": {
+              "minecraft:written_book_content": {
+                "title": {
+                  "raw": "La Nuit Fendue"
+                },
+                "author": "Ouma",
+                "pages": [
+                  {
+                    "raw": {
+                      "text": "Une nuit, la foudre a fendu la Pierre-Mère.\n\nLe premier feu et le premier orage en sont sortis, sans maison et fous de peur."
+                    }
+                  },
+                  {
+                    "raw": {
+                      "text": "Notre chef s'appelait Tonn. Il parlait lentement et réparait les tentes.\n\nJe l'ai connu petit."
+                    }
+                  },
+                  {
+                    "raw": {
+                      "text": "Il a posé la main sur la fente et il a demandé, comme on le lui avait appris :\n\n« Voulez-vous entrer ? »\n\nLe vent est tombé."
+                    }
+                  },
+                  {
+                    "raw": {
+                      "text": "Celui qui s'est relevé avait de la braise dans un bras et du tonnerre dans l'autre.\n\nSes deux loups avaient changé aussi."
+                    }
+                  },
+                  {
+                    "raw": {
+                      "text": "Nous l'appelons Tonnebraise.\n\nIl n'entend plus les pierres. Seulement le tonnerre."
+                    }
+                  }
+                ],
+                "resolved": true
+              }
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

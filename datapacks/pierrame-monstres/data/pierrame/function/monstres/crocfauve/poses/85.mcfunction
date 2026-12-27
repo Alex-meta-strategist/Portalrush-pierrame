@@ -1,0 +1,10 @@
+# Crocfauve, animation « walk », pose 4
+scoreboard players set @s moteur.pose 86
+scoreboard players add @s moteur.suite 2
+execute on passengers if entity @s[tag=moteur.os8] run data merge entity @s {start_interpolation:0,interpolation_duration:5,transformation:{translation:[-0.2563f,-1.19863f,0.4114f],left_rotation:[-0.5276f,-0.0217f,0.0065f,0.8492f],scale:[1f,1f,1f],right_rotation:[0f,0f,0f,1f]}}
+execute on passengers if entity @s[tag=moteur.os9] run data merge entity @s {start_interpolation:0,interpolation_duration:3,transformation:{translation:[-0.2517f,-1.35933f,0.4227f],left_rotation:[0.2403f,-0.0213f,0.0094f,0.9704f],scale:[1f,1f,1f],right_rotation:[0f,0f,0f,1f]}}
+execute on passengers if entity @s[tag=moteur.os12] run data merge entity @s {start_interpolation:0,interpolation_duration:9,transformation:{translation:[0.2443f,-1.52063f,0.2446f],left_rotation:[0.0001f,0.0002f,0.0108f,0.9999f],scale:[1f,1f,1f],right_rotation:[0f,0f,0f,1f]}}
+execute on passengers if entity @s[tag=moteur.os15] run data merge entity @s {start_interpolation:0,interpolation_duration:7,transformation:{translation:[-0.2063f,-0.82203f,-1.1152f],left_rotation:[-0.4194f,0.1675f,0.0542f,0.8905f],scale:[1f,1f,1f],right_rotation:[0f,0f,0f,1f]}}
+execute on passengers if entity @s[tag=moteur.os17] run data merge entity @s {start_interpolation:0,interpolation_duration:3,transformation:{translation:[-0.2358f,-0.97203f,-0.166f],left_rotation:[0.1779f,0.034f,0.0134f,0.9834f],scale:[1f,1f,1f],right_rotation:[0f,0f,0f,1f]}}
+execute on passengers if entity @s[tag=moteur.os18] run data merge entity @s {start_interpolation:0,interpolation_duration:3,transformation:{translation:[-0.2263f,-1.37043f,-0.2493f],left_rotation:[-0.0003f,0.0201f,0.0273f,0.9994f],scale:[1f,1f,1f],right_rotation:[0f,0f,0f,1f]}}
+execute on passengers if entity @s[tag=moteur.os19] run data merge entity @s {start_interpolation:0,interpolation_duration:3,transformation:{translation:[-0.214f,-1.57843f,-0.1764f],left_rotation:[0.0003f,0.018f,0.006f,0.9998f],scale:[1f,1f,1f],right_rotation:[0f,0f,0f,1f]}}
