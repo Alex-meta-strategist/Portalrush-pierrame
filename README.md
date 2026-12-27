@@ -87,9 +87,11 @@ Ils dorment à leur poste jusqu'à l'approche d'un joueur, et y retournent à pi
 |---|---|
 | La place d'un monstre ou d'un coffre | `ile.json`, puis relance `generer_ile.py` (dans le socle) |
 | Ce que contient un coffre | `datapacks/pierrame-butin/data/pierrame/loot_table/coffres/` |
-| Les chiffres d'une arme | `datapacks/pierrame-armes/data/pierrame/loot_table/armes/` |
+| La vie, la vitesse, les attaques, les sons ou le butin d'un monstre | `monstres.json` |
+| Les dégâts, la cadence ou l'usure d'une arme | `armes.json` |
 | Le pouvoir d'une arme | `datapacks/pierrame-armes/data/pierrame/function/armes/pouvoir/` |
-| Les attaques d'un monstre | `datapacks/pierrame-monstres/data/pierrame/function/monstres/<monstre>/coup/` |
 | Un livre | `datapacks/pierrame-histoire/data/pierrame/loot_table/livres/` |
+
+`monstres.json` et `armes.json` sont des fiches : après une modification, les datapacks doivent être refabriqués à partir d'elles, avec le skill `portalrush-ile`. Une retouche faite directement dans le datapack serait perdue à la fabrication suivante.
 
 Dans `monstres/<monstre>/poses/`, les fichiers sont produits à partir des animations Blockbench. Si une animation change, ils doivent être refaits : les modifier à la main n'a pas d'intérêt.

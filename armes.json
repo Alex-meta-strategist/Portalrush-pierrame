@@ -1,0 +1,93 @@
+{
+  "croc_meute": {
+    "nom": "Croc de la Meute",
+    "couleur": "gray",
+    "description": "Chaque coup te rend plus rapide",
+    "objet": "iron_sword",
+    "degats": 7,
+    "coups_par_seconde": 2.0,
+    "usure": 450,
+    "pouvoir": true
+  },
+  "epieu_chasse": {
+    "nom": "Épieu de Chasse",
+    "couleur": "gray",
+    "description": "Frappe de plus loin",
+    "objet": "iron_spear",
+    "degats": 7,
+    "coups_par_seconde": 1.2,
+    "allonge": 1.5,
+    "usure": 450
+  },
+  "hache_grisepeau": {
+    "nom": "Hache de Grisepeau",
+    "couleur": "yellow",
+    "description": "Affaiblit et ralentit la cible",
+    "objet": "iron_axe",
+    "degats": 10,
+    "coups_par_seconde": 1.0,
+    "usure": 600,
+    "pouvoir": true
+  },
+  "massue_briseos": {
+    "nom": "Massue Brise-Os",
+    "couleur": "yellow",
+    "description": "Assomme la cible, et frappe plus fort en tombant",
+    "objet": "mace",
+    "degats": 9,
+    "coups_par_seconde": 0.8,
+    "usure": 600,
+    "pouvoir": true
+  },
+  "baton_cendrorage": {
+    "nom": "Bâton de Cendrorage",
+    "couleur": "light_purple",
+    "description": "Clic droit : lance une boule de feu",
+    "objet": "carrot_on_a_stick",
+    "degats": 4,
+    "coups_par_seconde": 1.6
+  },
+  "faucille_orage": {
+    "nom": "Faucille d'Orage",
+    "couleur": "aqua",
+    "description": "La foudre saute sur 3 monstres voisins",
+    "objet": "diamond_sword",
+    "degats": 8,
+    "coups_par_seconde": 1.6,
+    "usure": 1200,
+    "pouvoir": true
+  },
+  "lame_orabraise": {
+    "nom": "Lame d'Orabraise",
+    "couleur": "gold",
+    "description": "Chaque coup te soigne un peu",
+    "objet": "netherite_sword",
+    "degats": 10,
+    "coups_par_seconde": 1.6,
+    "usure": 2031,
+    "rarete": "epic",
+    "enchantements": {
+      "sharpness": 3,
+      "fire_aspect": 2,
+      "unbreaking": 3
+    },
+    "pouvoir": true
+  },
+  "hache_tonnebraise": {
+    "nom": "Hache de Tonnebraise",
+    "couleur": "gold",
+    "description": "Toutes les 4 s, la foudre tombe sur la cible",
+    "objet": "netherite_axe",
+    "degats": 13,
+    "coups_par_seconde": 1.0,
+    "usure": 2031,
+    "rarete": "epic",
+    "enchantements": {
+      "sharpness": 5,
+      "efficiency": 4,
+      "unbreaking": 3,
+      "mending": 1
+    },
+    "pouvoir": true
+  }
+}
