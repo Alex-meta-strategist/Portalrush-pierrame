@@ -2,11 +2,12 @@
   "monstres": {
     "crocfauve": {
       "nom": "Crocfauve",
+      "affinites": {"nether": 10},
       "couleur": "gold",
       "corps": "ravager",
       "echelle": 0.7,
       "vie": 24,
-      "armure": 2,
+      "armure": 5,
       "vitesse": 0.34,
       "vue": 36,
       "stabilite": 0.1,
@@ -16,13 +17,13 @@
       "attaques": {
         "bite": {
           "vise": 5,
-          "coups": {"3": [{"son": ["entity.wolf.growl", 1, 0.9]}], "8": [{"frappe": ["^ ^.8 ^1.9", 1.8, 5]}, {"son": ["entity.fox.bite", 1.2, 0.7]}]},
+          "coups": {"3": [{"son": ["entity.wolf.growl", 1, 0.9]}], "8": [{"frappe": ["^ ^.8 ^1.9", 1.8, 3]}, {"son": ["entity.fox.bite", 1.2, 0.7]}]},
           "repos": [8, 16]
         }
       },
       "saut": {
         "cri": ["entity.wolf.growl", 1.3, 0.6],
-        "morsure": [{"frappe": ["^ ^.6 ^1.1", 2.0, 7]}, {"son": ["entity.fox.bite", 1.4, 0.6]}],
+        "morsure": [{"frappe": ["^ ^.6 ^1.1", 2.0, 4]}, {"son": ["entity.fox.bite", 1.4, 0.6]}],
         "choc": [{"son": ["entity.ravager.step", 1.2, 0.7]}, {"particules": ["block{block_state:\"minecraft:dirt\"}", "~ ~.1 ~", ".7 .1 .7", 0.1, 24]}]
       },
       "choix": [{"quand": "proche", "action": "bite"}, {"quand": "saut", "chance": 45, "action": "pounce"}],
@@ -31,11 +32,12 @@
     },
     "grisepeau": {
       "nom": "Grisepeau",
+      "affinites": {"nether": 10},
       "couleur": "gray",
       "corps": "husk",
       "echelle": 1.12,
       "vie": 30,
-      "armure": 4,
+      "armure": 10,
       "vitesse": 0.24,
       "vue": 32,
       "stabilite": 0.2,
@@ -49,7 +51,7 @@
           "coups": {
             "3": [{"son": ["entity.pillager.celebrate", 0.8, 0.6]}],
             "8": [{"son": ["entity.player.attack.sweep", 1, 0.7]}],
-            "9": [{"frappe": ["^ ^1 ^1.7", 2.1, 6]}]
+            "9": [{"frappe": ["^ ^1 ^1.7", 2.1, 3.5]}]
           },
           "repos": [10, 22]
         },
@@ -58,11 +60,11 @@
           "revise": [[11, 14], [20, 25]],
           "coups": {
             "7": [{"son": ["entity.player.attack.sweep", 1, 0.8]}],
-            "8": [{"frappe": ["^ ^1 ^1.7", 2.1, 4]}],
+            "8": [{"frappe": ["^ ^1 ^1.7", 2.1, 2.5]}],
             "16": [{"son": ["entity.player.attack.sweep", 1, 0.9]}],
-            "17": [{"frappe": ["^ ^1 ^1.7", 2.1, 4]}],
+            "17": [{"frappe": ["^ ^1 ^1.7", 2.1, 2.5]}],
             "30": [
-              {"frappe": ["^ ^.6 ^1.9", 2.5, 9]},
+              {"frappe": ["^ ^.6 ^1.9", 2.5, 5.5]},
               {"son": ["entity.generic.explode", 0.5, 1.5]},
               {"son": ["block.anvil.land", 0.4, 0.6]},
               {"particules": ["block{block_state:\"minecraft:dirt\"}", "^ ^.1 ^2", ".6 .1 .6", 0.1, 30]},
@@ -78,11 +80,12 @@
     },
     "cendrorage": {
       "nom": "Cendrorage",
+      "affinites": {"nether": 25},
       "couleur": "dark_purple",
       "corps": "husk",
       "echelle": 1.12,
       "vie": 46,
-      "armure": 4,
+      "armure": 10,
       "vitesse": 0.21,
       "vue": 40,
       "stabilite": 0.3,
@@ -96,7 +99,7 @@
           "vise": 5,
           "coups": {
             "8": [{"son": ["entity.player.attack.sweep", 1, 0.7]}],
-            "9": [{"frappe": ["^ ^1.1 ^1.8", 2.1, 5]}, {"frappe": ["^ ^1.1 ^1.8", 2.1, 1, "in_fire"]}, {"particules": ["flame", "^ ^1.1 ^1.8", ".4 .4 .4", 0.05, 16]}]
+            "9": [{"frappe": ["^ ^1.1 ^1.8", 2.1, 3]}, {"frappe": ["^ ^1.1 ^1.8", 2.1, 0.5, "in_fire"]}, {"particules": ["flame", "^ ^1.1 ^1.8", ".4 .4 .4", 0.05, 16]}]
           },
           "repos": [14, 26]
         },
@@ -116,17 +119,17 @@
             "2": [{"son": ["entity.evoker.prepare_summon", 1.2, 0.7]}],
             "20": [{"son": ["entity.blaze.shoot", 1.4, 0.5]}],
             "24": [
-              {"frappe": ["^ ^.8 ^.6", 3.0, 4, "in_fire"]},
+              {"frappe": ["^ ^.8 ^.6", 3.0, 2.5, "in_fire"]},
               {"particules": ["flame", "^ ^.2 ^.6", "1.3 .1 1.3", 0.06, 26]},
               {"particules": ["lava", "^ ^.2 ^.6", "1.2 .1 1.2", 0, 5]}
             ],
             "29": [
-              {"frappe": ["^ ^.8 ^.6", 3.0, 5, "lightning_bolt"]},
+              {"frappe": ["^ ^.8 ^.6", 3.0, 3, "lightning_bolt"]},
               {"son": ["entity.lightning_bolt.impact", 1, 1.3]},
               {"particules": ["electric_spark", "^ ^1 ^.6", "1.3 1 1.3", 0.4, 36]}
             ],
             "34": [
-              {"frappe": ["^ ^.8 ^.6", 3.0, 4, "in_fire"]},
+              {"frappe": ["^ ^.8 ^.6", 3.0, 2.5, "in_fire"]},
               {"particules": ["flame", "^ ^.2 ^.6", "1.3 .1 1.3", 0.06, 26]},
               {"particules": ["lava", "^ ^.2 ^.6", "1.2 .1 1.2", 0, 5]}
             ]
@@ -150,11 +153,12 @@
     },
     "orabraise": {
       "nom": "Orabraise",
+      "affinites": {"nether": 20},
       "couleur": "blue",
       "corps": "ravager",
       "echelle": 0.74,
       "vie": 38,
-      "armure": 4,
+      "armure": 10,
       "vitesse": 0.36,
       "vue": 40,
       "stabilite": 0.3,
@@ -167,8 +171,8 @@
           "coups": {
             "3": [{"son": ["entity.wolf.growl", 1, 0.7]}],
             "8": [
-              {"frappe": ["^ ^.8 ^1.9", 1.9, 6]},
-              {"frappe": ["^ ^.8 ^1.9", 1.9, 1, "in_fire"]},
+              {"frappe": ["^ ^.8 ^1.9", 1.9, 3.5]},
+              {"frappe": ["^ ^.8 ^1.9", 1.9, 0.5, "in_fire"]},
               {"son": ["entity.fox.bite", 1.2, 0.6]},
               {"particules": ["flame", "^ ^.9 ^2", ".3 .3 .3", 0.04, 14]},
               {"particules": ["electric_spark", "^ ^.9 ^2", ".4 .4 .4", 0.2, 10]}
@@ -191,11 +195,11 @@
       },
       "saut": {
         "cri": ["entity.wolf.growl", 1.3, 0.6],
-        "morsure": [{"frappe": ["^ ^.6 ^1.1", 2.0, 8]}, {"son": ["entity.fox.bite", 1.4, 0.6]}],
+        "morsure": [{"frappe": ["^ ^.6 ^1.1", 2.0, 5]}, {"son": ["entity.fox.bite", 1.4, 0.6]}],
         "choc": [
           {"son": ["entity.ravager.step", 1.2, 0.7]},
           {"particules": ["block{block_state:\"minecraft:dirt\"}", "~ ~.1 ~", ".7 .1 .7", 0.1, 24]},
-          {"frappe": ["~ ~.5 ~", 3.2, 3, "lightning_bolt"]},
+          {"frappe": ["~ ~.5 ~", 3.2, 2, "lightning_bolt"]},
           {"son": ["entity.lightning_bolt.impact", 1, 1.4]},
           {"particules": ["electric_spark", "~ ~.4 ~", "1.2 .3 1.2", 0.5, 40]},
           {"particules": ["flame", "~ ~.2 ~", "1.1 .1 1.1", 0.05, 24]}
@@ -212,11 +216,12 @@
     },
     "tonnebraise": {
       "nom": "Tonnebraise",
+      "affinites": {"nether": 40},
       "couleur": "red",
       "corps": "husk",
       "echelle": 1.6,
       "vie": 260,
-      "armure": 8,
+      "armure": 25,
       "vitesse": 0.22,
       "vue": 56,
       "stabilite": 1,
@@ -231,8 +236,8 @@
           "coups": {
             "4": [{"son": ["entity.ravager.roar", 0.8, 0.7]}],
             "13": [{"son": ["entity.player.attack.sweep", 1.6, 0.5]}],
-            "14": [{"frappe": ["^ ^1.2 ^3.4", 2.6, 12]}],
-            "16": [{"frappe": ["^ ^1.2 ^1.2", 2.6, 10]}]
+            "14": [{"frappe": ["^ ^1.2 ^3.4", 2.6, 7]}],
+            "16": [{"frappe": ["^ ^1.2 ^1.2", 2.6, 6]}]
           },
           "repos": [16, 30]
         },
@@ -246,31 +251,31 @@
               {"particules": ["block{block_state:\"minecraft:stone\"}", "^ ^.1 ^2.8", ".6 .1 .6", 0.2, 40]}
             ],
             "23": [
-              {"frappe": ["^ ^.9 ^3.1", 1.6, 9, "in_fire"]},
+              {"frappe": ["^ ^.9 ^3.1", 1.6, 5.5, "in_fire"]},
               {"son": ["item.firecharge.use", 1, 0.6]},
               {"particules": ["lava", "^ ^.3 ^3.1", ".3 .3 .3", 0, 6]},
               {"particules": ["flame", "^ ^.8 ^3.1", ".3 .7 .3", 0.05, 18]}
             ],
             "26": [
-              {"frappe": ["^ ^.9 ^4.1", 1.6, 9, "in_fire"]},
+              {"frappe": ["^ ^.9 ^4.1", 1.6, 5.5, "in_fire"]},
               {"son": ["item.firecharge.use", 1, 0.6]},
               {"particules": ["lava", "^ ^.3 ^4.1", ".3 .3 .3", 0, 6]},
               {"particules": ["flame", "^ ^.8 ^4.1", ".3 .7 .3", 0.05, 18]}
             ],
             "29": [
-              {"frappe": ["^ ^.9 ^5.1", 1.6, 9, "in_fire"]},
+              {"frappe": ["^ ^.9 ^5.1", 1.6, 5.5, "in_fire"]},
               {"son": ["item.firecharge.use", 1, 0.6]},
               {"particules": ["lava", "^ ^.3 ^5.1", ".3 .3 .3", 0, 6]},
               {"particules": ["flame", "^ ^.8 ^5.1", ".3 .7 .3", 0.05, 18]}
             ],
             "32": [
-              {"frappe": ["^ ^.9 ^6.1", 1.6, 9, "in_fire"]},
+              {"frappe": ["^ ^.9 ^6.1", 1.6, 5.5, "in_fire"]},
               {"son": ["item.firecharge.use", 1, 0.6]},
               {"particules": ["lava", "^ ^.3 ^6.1", ".3 .3 .3", 0, 6]},
               {"particules": ["flame", "^ ^.8 ^6.1", ".3 .7 .3", 0.05, 18]}
             ],
             "35": [
-              {"frappe": ["^ ^.9 ^7.1", 1.6, 9, "in_fire"]},
+              {"frappe": ["^ ^.9 ^7.1", 1.6, 5.5, "in_fire"]},
               {"son": ["item.firecharge.use", 1, 0.6]},
               {"particules": ["lava", "^ ^.3 ^7.1", ".3 .3 .3", 0, 6]},
               {"particules": ["flame", "^ ^.8 ^7.1", ".3 .7 .3", 0.05, 18]}
@@ -289,17 +294,17 @@
               {"son": ["block.beacon.activate", 1.2, 1.6]}
             ],
             "26": [
-              {"frappe": ["^0 ^1 ^3.2", 2.0, 10, "lightning_bolt"]},
+              {"frappe": ["^0 ^1 ^3.2", 2.0, 6, "lightning_bolt"]},
               {"son": ["entity.lightning_bolt.impact", 1.4, 1]},
               {"particules": ["electric_spark", "^0 ^.4 ^3.2", ".6 .6 .6", 0.5, 30]}
             ],
             "30": [
-              {"frappe": ["^1.2 ^1 ^4.6", 2.0, 10, "lightning_bolt"]},
+              {"frappe": ["^1.2 ^1 ^4.6", 2.0, 6, "lightning_bolt"]},
               {"son": ["entity.lightning_bolt.impact", 1.4, 1]},
               {"particules": ["electric_spark", "^1.2 ^.4 ^4.6", ".6 .6 .6", 0.5, 30]}
             ],
             "34": [
-              {"frappe": ["^-1.2 ^1 ^4.6", 2.0, 10, "lightning_bolt"]},
+              {"frappe": ["^-1.2 ^1 ^4.6", 2.0, 6, "lightning_bolt"]},
               {"son": ["entity.lightning_bolt.impact", 1.4, 1]},
               {"particules": ["electric_spark", "^-1.2 ^.4 ^4.6", ".6 .6 .6", 0.5, 30]}
             ],

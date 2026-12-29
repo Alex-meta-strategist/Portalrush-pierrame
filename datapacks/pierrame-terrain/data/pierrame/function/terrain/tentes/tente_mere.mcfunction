@@ -14,5 +14,5 @@ place template pierrame:tente_mere_01 13 97 25
 place template pierrame:tente_mere_10 54 95 -17
 place template pierrame:tente_mere_11 54 95 25
 kill @e[type=minecraft:item,x=13,y=80,z=-17,dx=81,dy=120,dz=84]
-forceload remove 13 -17 94 67
-function pierrame:terrain/termine
+# Les tronçons restent chargés 10 secondes : sans ça, la lumière de cette tente n'est pas calculée partout.
+schedule function pierrame:terrain/tentes/tente_mere_fin 200t replace

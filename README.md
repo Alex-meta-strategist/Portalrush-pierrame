@@ -9,7 +9,7 @@ La première île de [Portalrush](https://github.com/Alex-meta-strategist/Portal
 ## Installer
 
 1. Copie le contenu de `monde/` dans un nouveau dossier de `saves/`, par exemple `saves/Pierrame/`.
-2. Dans son dossier `datapacks/`, copie les six datapacks de `datapacks/`, puis les trois du socle ([Portalrush](https://github.com/Alex-meta-strategist/Portalrush)).
+2. Dans son dossier `datapacks/`, copie les sept datapacks de `datapacks/`, puis les quatre du socle ([Portalrush](https://github.com/Alex-meta-strategist/Portalrush)).
 3. Copie `resourcepacks/pierrame-textures` dans ton dossier `resourcepacks`, puis active-le dans Options > Packs de ressources.
 4. Ouvre le monde. Les tentes se montent toutes seules en quelques secondes.
 
@@ -48,10 +48,10 @@ Testé avec Minecraft Horizon, version 26.4.1.
 
 | Monstre | Points de vie | Nombre | Rôle |
 |---|---|---|---|
-| [Crocfauve](fiches/crocfauve.md) | 24 | 24 | Loup, attaque en bondissant |
-| [Grisepeau](fiches/grisepeau.md) | 30 | 24 | Guerrier à la hache |
-| [Cendrorage](fiches/cendrorage.md) | 46 | 13 | Shaman, feu et éclairs à distance |
-| [Orabraise](fiches/orabraise.md) | 38 | appelé par le chef | Loup de braise |
+| [Crocfauve](fiches/crocfauve.md) | 62 | 24 | Loup, attaque en bondissant |
+| [Grisepeau](fiches/grisepeau.md) | 66 | 24 | Guerrier à la hache |
+| [Cendrorage](fiches/cendrorage.md) | 80 | 13 | Shaman, feu et éclairs à distance |
+| [Orabraise](fiches/orabraise.md) | 42 | appelé par le chef | Loup de braise |
 | [Tonnebraise](fiches/tonnebraise.md) | 260 | 1 | Le chef |
 
 Ils dorment à leur poste jusqu'à l'approche d'un joueur, et y retournent à pied quand on s'enfuit.
@@ -62,14 +62,14 @@ Ils dorment à leur poste jusqu'à l'approche d'un joueur, et y retournent à pi
 
 | Arme | Dégâts | Coups par seconde | Pouvoir | Coffres |
 |---|---|---|---|---|
-| Croc de la Meute | 7 | 2,0 | Chaque coup rend plus rapide | Loups |
-| Épieu de Chasse | 7 | 1,2 | Frappe de plus loin | Loups |
-| Hache de Grisepeau | 10 | 1,0 | Affaiblit et ralentit la cible | Guerriers |
+| Croc de la Meute | 4 | 2,0 | Chaque coup rend plus rapide | Loups |
+| Épieu de Chasse | 6 | 1,2 | Frappe de plus loin | Loups |
+| Hache de Grisepeau | 7,5 | 1,0 | Affaiblit et ralentit la cible | Guerriers |
 | Massue Brise-Os | 9 | 0,8 | Assomme la cible 2 secondes | Guerriers |
-| Bâton de Cendrorage | 4 (boule de feu : 8) | 1,6 | Clic droit : lance une boule de feu | Shamans |
-| Faucille d'Orage | 8 | 1,6 | La foudre saute sur 3 ennemis voisins | Shamans |
-| Lame d'Orabraise | 10 | 1,6 | Enflamme la cible et soigne son porteur | Chef |
-| Hache de Tonnebraise | 13 | 1,0 | La foudre tombe sur la cible, toutes les 4 secondes au plus | Trésor |
+| Bâton de Cendrorage | 3 (boule de feu : 5) | 1,6 | Clic droit : lance une boule de feu | Shamans |
+| Faucille d'Orage | 5 | 1,6 | La foudre saute sur 3 ennemis voisins | Shamans |
+| Lame d'Orabraise | 5 | 1,6 | Enflamme la cible et soigne son porteur | Chef |
+| Hache de Tonnebraise | 7 | 1,0 | La foudre tombe sur la cible, toutes les 4 secondes au plus | Trésor |
 
 ## Les coffres
 
@@ -95,3 +95,7 @@ Ils dorment à leur poste jusqu'à l'approche d'un joueur, et y retournent à pi
 `monstres.json` et `armes.json` sont des fiches : après une modification, les datapacks doivent être refabriqués à partir d'elles, avec le skill `portalrush-ile`. Une retouche faite directement dans le datapack serait perdue à la fabrication suivante.
 
 Dans `monstres/<monstre>/poses/`, les fichiers sont produits à partir des animations Blockbench. Si une animation change, ils doivent être refaits : les modifier à la main n'a pas d'intérêt.
+
+## Équilibrage
+
+Les points de vie et les dégâts de ce README sont ceux du jeu. Ils sont réglés après la fabrication des datapacks, par `serveur/equilibre/equilibre.py` du dépôt [Portalrush](https://github.com/Alex-meta-strategist/Portalrush) (la marque est dans `equilibre.json`). Les fiches `monstres.json` et `armes.json`, et les pages de `fiches/`, gardent les chiffres d'avant : si tu refabriques l'île, relance ensuite `bonus_armures.py`, puis `equilibre.py`.

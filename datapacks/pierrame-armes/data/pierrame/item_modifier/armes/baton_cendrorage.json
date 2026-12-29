@@ -1,0 +1,38 @@
+{
+  "type": "minecraft:set_components",
+  "components": {
+    "minecraft:lore": [
+      {
+        "text": "Clic droit : lance une boule de feu",
+        "color": "gray",
+        "italic": false
+      },
+      {
+        "text": "Rare, niveau 1",
+        "color": "#5ee6f0",
+        "italic": false
+      },
+      [
+        "",
+        {
+          "text": "",
+          "font": "affinites:icones",
+          "color": "white",
+          "italic": false
+        },
+        {
+          "text": " +7 Nether",
+          "color": "#ff7a33",
+          "italic": false
+        }
+      ]
+    ],
+    "minecraft:custom_data": {
+      "arme": "pierrame:baton_cendrorage",
+      "affinites": {
+        "nether": 7
+      }
+    },
+    "minecraft:rarity": "rare"
+  }
+}

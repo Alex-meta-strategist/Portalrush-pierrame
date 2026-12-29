@@ -1,9 +1,9 @@
 # Attend que chaque coffre soit chargé, puis le remplace par un coffre neuf.
 execute unless loaded -129 101 -60 run return run schedule function pierrame:butin/remplir 20t replace
 execute unless loaded -126 101 -62 run return run schedule function pierrame:butin/remplir 20t replace
-execute unless loaded -11 108 -24 run return run schedule function pierrame:butin/remplir 20t replace
-execute unless loaded -10 108 -29 run return run schedule function pierrame:butin/remplir 20t replace
-execute unless loaded -23 107 -17 run return run schedule function pierrame:butin/remplir 20t replace
+execute unless loaded -116 102 8 run return run schedule function pierrame:butin/remplir 20t replace
+execute unless loaded -111 102 9 run return run schedule function pierrame:butin/remplir 20t replace
+execute unless loaded -123 101 -4 run return run schedule function pierrame:butin/remplir 20t replace
 execute unless loaded 44 101 -66 run return run schedule function pierrame:butin/remplir 20t replace
 execute unless loaded 45 101 -69 run return run schedule function pierrame:butin/remplir 20t replace
 execute unless loaded -61 103 38 run return run schedule function pierrame:butin/remplir 20t replace
@@ -26,15 +26,15 @@ setblock -129 101 -60 minecraft:chest[facing=north]{LootTable:"pierrame:coffres/
 data merge block -126 101 -62 {Items:[]}
 setblock -126 101 -62 minecraft:air
 setblock -126 101 -62 minecraft:chest[facing=west]{LootTable:"pierrame:coffres/loups"}
-data merge block -11 108 -24 {Items:[]}
-setblock -11 108 -24 minecraft:air
-setblock -11 108 -24 minecraft:chest[facing=west]{LootTable:"pierrame:coffres/guerriers"}
-data merge block -10 108 -29 {Items:[]}
-setblock -10 108 -29 minecraft:air
-setblock -10 108 -29 minecraft:chest[facing=west]{LootTable:"pierrame:coffres/guerriers"}
-data merge block -23 107 -17 {Items:[]}
-setblock -23 107 -17 minecraft:air
-setblock -23 107 -17 minecraft:chest[facing=north]{LootTable:"pierrame:coffres/guerriers"}
+data merge block -116 102 8 {Items:[]}
+setblock -116 102 8 minecraft:air
+setblock -116 102 8 minecraft:chest[facing=north]{LootTable:"pierrame:coffres/guerriers"}
+data merge block -111 102 9 {Items:[]}
+setblock -111 102 9 minecraft:air
+setblock -111 102 9 minecraft:chest[facing=north]{LootTable:"pierrame:coffres/guerriers"}
+data merge block -123 101 -4 {Items:[]}
+setblock -123 101 -4 minecraft:air
+setblock -123 101 -4 minecraft:chest[facing=east]{LootTable:"pierrame:coffres/guerriers"}
 data merge block 44 101 -66 {Items:[]}
 setblock 44 101 -66 minecraft:air
 setblock 44 101 -66 minecraft:chest[facing=west]{LootTable:"pierrame:coffres/guerriers"}
@@ -85,9 +85,9 @@ setblock 63 99 2 minecraft:air
 setblock 63 99 2 minecraft:chest[facing=south]{LootTable:"pierrame:coffres/shamans"}
 forceload remove -129 -60
 forceload remove -126 -62
-forceload remove -11 -24
-forceload remove -10 -29
-forceload remove -23 -17
+forceload remove -116 8
+forceload remove -111 9
+forceload remove -123 -4
 forceload remove 44 -66
 forceload remove 45 -69
 forceload remove -61 38

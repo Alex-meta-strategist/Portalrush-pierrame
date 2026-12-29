@@ -1,4 +1,4 @@
-# Donne les huit armes.   /function pierrame:armes/recevoir
+# Donne toutes les armes.   /function pierrame:armes/recevoir
 loot give @s loot pierrame:armes/croc_meute
 loot give @s loot pierrame:armes/epieu_chasse
 loot give @s loot pierrame:armes/hache_grisepeau

@@ -1,0 +1,26 @@
+{
+  "braise": {
+    "nom": "Armure de Braise",
+    "affinite": "nether",
+    "matiere": "iron",
+    "description": "Forgée dans le foyer des shamans",
+    "pieces": {
+      "tete": "Heaume de Braise",
+      "torse": "Plastron de Braise",
+      "jambieres": "Jambières de Braise",
+      "pieds": "Bottes de Braise"
+    },
+    "enchantements": {
+      "toutes": {
+        "protection": 1,
+        "unbreaking": 2
+      },
+      "torse": {
+        "fire_protection": 2
+      },
+      "pieds": {
+        "soul_speed": 2
+      }
+    }
+  }
+}

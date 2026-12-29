@@ -1,6 +1,7 @@
 {
   "croc_meute": {
     "nom": "Croc de la Meute",
+    "affinites": {"nether": 20},
     "couleur": "gray",
     "description": "Chaque coup te rend plus rapide",
     "objet": "iron_sword",
@@ -11,6 +12,7 @@
   },
   "epieu_chasse": {
     "nom": "Épieu de Chasse",
+    "affinites": {"nether": 20},
     "couleur": "gray",
     "description": "Frappe de plus loin",
     "objet": "iron_spear",
@@ -21,6 +23,7 @@
   },
   "hache_grisepeau": {
     "nom": "Hache de Grisepeau",
+    "affinites": {"nether": 20},
     "couleur": "yellow",
     "description": "Affaiblit et ralentit la cible",
     "objet": "iron_axe",
@@ -31,6 +34,7 @@
   },
   "massue_briseos": {
     "nom": "Massue Brise-Os",
+    "affinites": {"nether": 20},
     "couleur": "yellow",
     "description": "Assomme la cible, et frappe plus fort en tombant",
     "objet": "mace",
@@ -41,6 +45,7 @@
   },
   "baton_cendrorage": {
     "nom": "Bâton de Cendrorage",
+    "affinites": {"nether": 30},
     "couleur": "light_purple",
     "description": "Clic droit : lance une boule de feu",
     "objet": "carrot_on_a_stick",
@@ -49,6 +54,7 @@
   },
   "faucille_orage": {
     "nom": "Faucille d'Orage",
+    "affinites": {"nether": 30},
     "couleur": "aqua",
     "description": "La foudre saute sur 3 monstres voisins",
     "objet": "diamond_sword",
@@ -59,6 +65,7 @@
   },
   "lame_orabraise": {
     "nom": "Lame d'Orabraise",
+    "affinites": {"nether": 40},
     "couleur": "gold",
     "description": "Chaque coup te soigne un peu",
     "objet": "netherite_sword",
@@ -75,6 +82,7 @@
   },
   "hache_tonnebraise": {
     "nom": "Hache de Tonnebraise",
+    "affinites": {"nether": 40},
     "couleur": "gold",
     "description": "Toutes les 4 s, la foudre tombe sur la cible",
     "objet": "netherite_axe",

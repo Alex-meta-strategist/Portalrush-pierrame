@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:loot_table",
+          "value": "pierrame:armures/braise_tete",
+          "weight": 3
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "pierrame:armures/braise_torse",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "pierrame:armures/braise_jambieres",
+          "weight": 3
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "pierrame:armures/braise_pieds",
+          "weight": 4
+        }
+      ]
+    }
+  ]
+}
