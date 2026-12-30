@@ -1,0 +1,14 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "pierrame:braise"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "pierrame:braise"
+      }
+    ]
+  }
+}

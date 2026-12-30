@@ -1,0 +1,38 @@
+{
+  "type": "minecraft:set_components",
+  "components": {
+    "minecraft:lore": [
+      {
+        "text": "Frappe de plus loin",
+        "color": "gray",
+        "italic": false
+      },
+      {
+        "text": "Peu commun, niveau 1",
+        "color": "#f2e35c",
+        "italic": false
+      },
+      [
+        "",
+        {
+          "text": "",
+          "font": "affinites:icones",
+          "color": "white",
+          "italic": false
+        },
+        {
+          "text": " +4 Nether",
+          "color": "#ff7a33",
+          "italic": false
+        }
+      ]
+    ],
+    "minecraft:custom_data": {
+      "arme": "pierrame:epieu_chasse",
+      "affinites": {
+        "nether": 4
+      }
+    },
+    "minecraft:rarity": "uncommon"
+  }
+}

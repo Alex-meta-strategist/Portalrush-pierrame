@@ -1,9 +1,9 @@
 # Remplit tous les coffres à nouveau. Ce qu'on y avait laissé est perdu.
 forceload add -129 -60
 forceload add -126 -62
-forceload add -11 -24
-forceload add -10 -29
-forceload add -23 -17
+forceload add -116 8
+forceload add -111 9
+forceload add -123 -4
 forceload add 44 -66
 forceload add 45 -69
 forceload add -61 38

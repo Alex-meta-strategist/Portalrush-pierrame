@@ -1,0 +1,38 @@
+{
+  "type": "minecraft:set_components",
+  "components": {
+    "minecraft:lore": [
+      {
+        "text": "Toutes les 4 s, la foudre tombe sur la cible",
+        "color": "gray",
+        "italic": false
+      },
+      {
+        "text": "Épique, niveau 1",
+        "color": "#f07af0",
+        "italic": false
+      },
+      [
+        "",
+        {
+          "text": "",
+          "font": "affinites:icones",
+          "color": "white",
+          "italic": false
+        },
+        {
+          "text": " +10 Nether",
+          "color": "#ff7a33",
+          "italic": false
+        }
+      ]
+    ],
+    "minecraft:custom_data": {
+      "arme": "pierrame:hache_tonnebraise",
+      "affinites": {
+        "nether": 10
+      }
+    },
+    "minecraft:rarity": "epic"
+  }
+}

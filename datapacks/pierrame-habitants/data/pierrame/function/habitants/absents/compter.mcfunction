@@ -34,15 +34,15 @@ execute if score #p31 pierrame.etat matches 1 positioned 73.5 99 -71.5 if entity
 execute if score #p32 pierrame.etat matches 1 positioned -69.5 102 43.5 if entity @a[gamemode=!spectator,distance=..40] run scoreboard players add #p32 pierrame.absent 1
 execute if score #p33 pierrame.etat matches 1 positioned -34.5 106 -6.5 if entity @a[gamemode=!spectator,distance=..40] run scoreboard players add #p33 pierrame.absent 1
 execute if score #p34 pierrame.etat matches 1 positioned -108.5 103 53.5 if entity @a[gamemode=!spectator,distance=..40] run scoreboard players add #p34 pierrame.absent 1
-execute if score #p35 pierrame.etat matches 1 positioned -24.5 107 -37.5 if entity @a[gamemode=!spectator,distance=..40] run scoreboard players add #p35 pierrame.absent 1
+execute if score #p35 pierrame.etat matches 1 positioned -101.5 101 -5.5 if entity @a[gamemode=!spectator,distance=..40] run scoreboard players add #p35 pierrame.absent 1
 execute if score #p36 pierrame.etat matches 1 positioned 49.5 102 -100.5 if entity @a[gamemode=!spectator,distance=..40] run scoreboard players add #p36 pierrame.absent 1
 execute if score #p37 pierrame.etat matches 1 positioned -2.5 108 -62.5 if entity @a[gamemode=!spectator,distance=..40] run scoreboard players add #p37 pierrame.absent 1
 execute if score #p38 pierrame.etat matches 1 positioned -87.5 101 0.5 if entity @a[gamemode=!spectator,distance=..40] run scoreboard players add #p38 pierrame.absent 1
 execute if score #p39 pierrame.etat matches 1 positioned -78.5 101 -3.5 if entity @a[gamemode=!spectator,distance=..40] run scoreboard players add #p39 pierrame.absent 1
 execute if score #p40 pierrame.etat matches 1 positioned -54.5 101 -36.5 if entity @a[gamemode=!spectator,distance=..40] run scoreboard players add #p40 pierrame.absent 1
-execute if score #p41 pierrame.etat matches 1 positioned -103.5 101 3.5 if entity @a[gamemode=!spectator,distance=..40] run scoreboard players add #p41 pierrame.absent 1
+execute if score #p41 pierrame.etat matches 1 positioned -35.5 105 -30.5 if entity @a[gamemode=!spectator,distance=..40] run scoreboard players add #p41 pierrame.absent 1
 execute if score #p42 pierrame.etat matches 1 positioned -74.5 101 -29.5 if entity @a[gamemode=!spectator,distance=..40] run scoreboard players add #p42 pierrame.absent 1
-execute if score #p43 pierrame.etat matches 1 positioned -115.5 101 -4.5 if entity @a[gamemode=!spectator,distance=..40] run scoreboard players add #p43 pierrame.absent 1
+execute if score #p43 pierrame.etat matches 1 positioned -120.5 101 -24.5 if entity @a[gamemode=!spectator,distance=..40] run scoreboard players add #p43 pierrame.absent 1
 execute if score #p44 pierrame.etat matches 1 positioned -92.5 101 -22.5 if entity @a[gamemode=!spectator,distance=..40] run scoreboard players add #p44 pierrame.absent 1
 execute if score #p45 pierrame.etat matches 1 positioned -77.5 102 -48.5 if entity @a[gamemode=!spectator,distance=..40] run scoreboard players add #p45 pierrame.absent 1
 execute if score #p46 pierrame.etat matches 1 positioned -105.5 101 -28.5 if entity @a[gamemode=!spectator,distance=..40] run scoreboard players add #p46 pierrame.absent 1
@@ -52,7 +52,7 @@ execute if score #p49 pierrame.etat matches 1 positioned -54.5 102 50.5 if entit
 execute if score #p50 pierrame.etat matches 1 positioned -14.5 106 -6.5 if entity @a[gamemode=!spectator,distance=..40] run scoreboard players add #p50 pierrame.absent 1
 execute if score #p51 pierrame.etat matches 1 positioned -103.5 102 68.5 if entity @a[gamemode=!spectator,distance=..40] run scoreboard players add #p51 pierrame.absent 1
 execute if score #p52 pierrame.etat matches 1 positioned 20.5 100 -61.5 if entity @a[gamemode=!spectator,distance=..40] run scoreboard players add #p52 pierrame.absent 1
-execute if score #p53 pierrame.etat matches 1 positioned -42.5 103 -33.5 if entity @a[gamemode=!spectator,distance=..40] run scoreboard players add #p53 pierrame.absent 1
+execute if score #p53 pierrame.etat matches 1 positioned -42.5 102 -33.5 if entity @a[gamemode=!spectator,distance=..40] run scoreboard players add #p53 pierrame.absent 1
 execute if score #p54 pierrame.etat matches 1 positioned -112.5 101 18.5 if entity @a[gamemode=!spectator,distance=..40] run scoreboard players add #p54 pierrame.absent 1
 execute if score #p55 pierrame.etat matches 1 positioned -87.5 101 -10.5 if entity @a[gamemode=!spectator,distance=..40] run scoreboard players add #p55 pierrame.absent 1
 execute if score #p56 pierrame.etat matches 1 positioned -29.5 112 -87.5 if entity @a[gamemode=!spectator,distance=..40] run scoreboard players add #p56 pierrame.absent 1

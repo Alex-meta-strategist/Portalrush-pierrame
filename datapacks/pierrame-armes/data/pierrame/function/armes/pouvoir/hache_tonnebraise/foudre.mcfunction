@@ -9,4 +9,4 @@ playsound minecraft:entity.lightning_bolt.impact hostile @a[distance=..48] ~ ~ ~
 playsound minecraft:entity.lightning_bolt.thunder hostile @a[distance=..48] ~ ~ ~ 0.6 1.3
 particle minecraft:electric_spark ~ ~.5 ~ .8 .6 .8 0.6 40 normal @a[distance=..64]
 particle minecraft:flame ~ ~.2 ~ .8 .1 .8 0.05 18 normal @a[distance=..64]
-execute as @e[type=#pierrame:armes/ennemis,tag=!pierrame.armes.source,distance=..4] run damage @s 8 minecraft:lightning_bolt by @p[tag=pierrame.armes.porteur]
+execute as @e[type=#pierrame:armes/ennemis,tag=!pierrame.armes.source,distance=..4] run damage @s 4 minecraft:lightning_bolt by @p[tag=pierrame.armes.porteur]
